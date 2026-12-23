@@ -1,0 +1,11 @@
+{
+  "lr_weight": 0.8,
+  "cnn_weight": 0.0,
+  "bilstm_weight": 0.2,
+  "threshold": 0.5,
+  "validation_metrics": {
+    "accuracy": 0.8796,
+    "macro_f1": 0.879518554542871,
+    "auc": 0.9507683199999999
+  }
+}
